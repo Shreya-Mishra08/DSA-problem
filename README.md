@@ -14,6 +14,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/22Shree08/DSA-problem/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/22Shree08/DSA-problem/tree/master/0013-roman-to-integer) |
 ## Two Pointers
 |  |
 | ------- |
@@ -51,6 +52,7 @@
 | [0002-add-two-numbers](https://github.com/22Shree08/DSA-problem/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/22Shree08/DSA-problem/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/22Shree08/DSA-problem/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/22Shree08/DSA-problem/tree/master/0013-roman-to-integer) |
 | [0539-minimum-time-difference](https://github.com/22Shree08/DSA-problem/tree/master/0539-minimum-time-difference) |
 ## Recursion
 |  |
@@ -62,6 +64,7 @@
 | ------- |
 | [0006-zigzag-conversion](https://github.com/22Shree08/DSA-problem/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/22Shree08/DSA-problem/tree/master/0008-string-to-integer-atoi) |
+| [0013-roman-to-integer](https://github.com/22Shree08/DSA-problem/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/22Shree08/DSA-problem/tree/master/0014-longest-common-prefix) |
 | [0539-minimum-time-difference](https://github.com/22Shree08/DSA-problem/tree/master/0539-minimum-time-difference) |
 ## Sorting
